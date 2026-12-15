@@ -1,0 +1,15 @@
+streamlit
+requests
+beautifulsoup4
+pandas
+numpy
+scikit-learn
+geopy
+folium
+streamlit-folium
+plotly
+matplotlib
+reportlab
+pillow
+lxml
+python-dateutil
